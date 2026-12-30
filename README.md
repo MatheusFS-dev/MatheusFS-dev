@@ -1,51 +1,27 @@
-<h1 align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?height=100&type=waving&color=C8BE25&section=header"
-    alt="header"
-  /><br>
-  <b>Hi, I’m Matheus Ferreira Silva</b>
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-</h1>
-
 <p align="center">
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=30&lines=👨‍💻+Developer+and+Researcher"></a>
+  <img src="assets/hero.svg" width="100%" alt="Terminal with an ASCII portrait of Matheus Ferreira Silva. Topics: Machine Learning, Neural Architecture Search, Computer Vision, LiDAR, SDR, Wireless Communications, FAS and FAMA, B5G Networks">
 </p>
 
-- 🔭 I’m currently working on **Machine Learning** projects <img src="https://cultofthepartyparrot.com/parrots/hd/scienceparrot.gif" width="25"/>
+Received the Bachelor's degree and the Master's degree in Telecommunications Engineering from the National Institute of Telecommunications (Inatel), Brazil. He also received the Technical degree in Electronics from the National Industrial Training Service (SENAI).
 
-- 📡 Telecommunications Engineering <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="40" />
+He is currently a Ph.D. student at Inatel and works as a telecommunications engineer researcher at its Radiocommunications Reference Center (CRR).
 
-- 🌐 All of my projects are available at [My Projects](https://github.com/MatheusFS-dev/) <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="27" />
+His research experience includes software-defined radio (SDR), cybersecurity, the Internet of Things (IoT), and spectrum sensing. He also applies artificial intelligence (AI) to light detection and ranging (LiDAR) positioning and to beyond fifth-generation (B5G) and sixth-generation (6G) systems, including neural architecture search (NAS) for millimeter-wave (mmWave) beam selection and fluid antenna port selection.
 
----
-
-### Contributions calendar
+He has published in international conferences and journals, including IEEE Access, IEEE Communications Letters, and Sensors.
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/MatheusFS-dev/MatheusFS-dev/main/metrics.plugin.isocalendar.fullyear.svg"
-    alt="MatheusFS-dev contribution calendar"
-    width="100%"
-  />
+  <img src="assets/code.svg" width="100%" alt="Contributions in the last year and most used languages">
 </p>
-
-
----
-
-### 📄 Published Papers
-
-- Check my [LinkedIn](https://www.linkedin.com/in/matheus-ferreira-silva/) 
-
----
 
 <p align="center">
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=23&center=true&vCenter=true&width=600&height=30&lines=How+to+contact+me+🤝"></a>
+  <img src="assets/parrot.svg" width="100%" alt="A party parrot with headphones typing on a laptop">
 </p>
 
-<div align=center>
- <a href="https://www.linkedin.com/in/matheus-ferreira-silva/" target="_blank"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=LinkedIn&color=0A66C2&logo=LinkedIn&logoColor=FFFFFF&label=" alt="LinkedIn" /></a>
- &nbsp;
- <a href="mailto:matheusferreiravga@gmail.com?subject=Hello%20from%20GitHub!" target="_blank"><img alt="Email" src="https://img.shields.io/static/v1?style=for-the-badge&message=Gmail&color=EA4335&logo=Gmail&logoColor=FFFFFF&label=" /></a>
-</div>
+<p align="center">
+  <img src="assets/papers.svg" width="100%" alt="Some selected papers, with year, venue, kind, and title">
+</p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/matheus-ferreira-silva/"><img src="assets/linkedin.svg" width="340" alt="More on my LinkedIn"></a>
+</p>
